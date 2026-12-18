@@ -1,0 +1,9 @@
+[
+  {
+    "id": "1",
+    "email": "demo@example.com",
+    "name": "Demo User",
+    "password": "demo1234",
+    "organisationIds": ["f03723f6-22c9-47ab-ab55-f657ac8dd4c4"]
+  }
+]
